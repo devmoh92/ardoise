@@ -1,25 +1,40 @@
-@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600;700&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root{
-  --char:#14100d;
-  --char2:#1e1813;
-  --char3:#2a211a;
-  --ember:#ff6a1a;
-  --ember2:#ffb347;
-  --cream:#fff6e9;
-  --cream2:#f3e6d3;
-  --muted:#c9b8a3;
-  --line:rgba(255,246,233,.14);
-  --green:#25d366;
+  --ardoise:#171a17;
+  --ardoise2:#20241f;
+  --ardoise3:#2a2f28;
+  --creme:#f6efe1;
+  --creme2:#efe4cf;
+  --papier:#fbf7ec;
+  --dore:#c39a3b;
+  --dore2:#e3c478;
+  --olive:#6b7248;
+  --olive2:#454d2e;
+  --encre:#23261f;
+  --muted:#6f6a5c;
+  --line:#ddd0b4;
 }
 html{scroll-behavior:smooth}
-body{background:var(--char);color:var(--cream);font-family:'DM Sans',system-ui,sans-serif}
-.font-display{font-family:'Oswald',sans-serif}
-::selection{background:var(--ember);color:#fff}
+body{background:var(--creme);color:var(--encre);font-family:'Jost',system-ui,sans-serif}
+.font-display{font-family:'Cormorant Garamond',Georgia,serif}
+.chalk{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;color:#f3ecd9;text-shadow:0 0 1px rgba(255,255,255,.65),1px 1px 0 rgba(255,255,255,.18)}
+.chalk-board{
+  background:
+    radial-gradient(ellipse 60% 40% at 18% 12%,rgba(255,255,255,.07),transparent 60%),
+    radial-gradient(ellipse 50% 35% at 85% 80%,rgba(255,255,255,.05),transparent 60%),
+    radial-gradient(ellipse 35% 25% at 60% 30%,rgba(255,255,255,.04),transparent 60%),
+    linear-gradient(160deg,#22271f,#171a16 55%,#1d211b);
+}
+.chalk-line{border-bottom:2px dashed rgba(243,236,217,.35)}
+.gold-rule{height:1px;background:linear-gradient(90deg,transparent,var(--dore),transparent)}
+.texture{background-image:radial-gradient(rgba(195,154,59,.13) 1px,transparent 1px);background-size:22px 22px}
 input,select,textarea{outline:none}
-input:focus,select:focus,textarea:focus{border-color:var(--ember)!important;box-shadow:0 0 0 3px rgba(255,106,26,.25)}
-.no-scrollbar::-webkit-scrollbar{display:none}
-.no-scrollbar{scrollbar-width:none}
+input:focus,select:focus,textarea:focus{border-color:var(--dore)!important;box-shadow:0 0 0 3px rgba(195,154,59,.22)}
+.pin{width:32px;height:32px;border-radius:9999px;background:var(--ardoise);color:var(--dore2);border:2px solid var(--dore);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.pin--on{background:var(--dore);color:var(--ardoise);transform:scale(1.15)}
+.map-selected{background:var(--creme2)!important;border-color:var(--dore)!important}
+::selection{background:var(--dore);color:#fff}
