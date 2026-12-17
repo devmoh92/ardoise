@@ -1,0 +1,35 @@
+[
+  {
+    "id": "1797506447076_6kfd6d",
+    "value": {
+      "name": "SQDQSD",
+      "rating": 3,
+      "text": "SQD",
+      "dish": "SQDQS",
+      "date": "À l'instant"
+    },
+    "createdAt": "2026-12-17T11:20:47.076Z"
+  },
+  {
+    "id": "1797506016696_rmhba7",
+    "value": {
+      "name": "XVXV",
+      "rating": 4,
+      "text": "CXVXCV",
+      "dish": "CVXCV",
+      "date": "À l'instant"
+    },
+    "createdAt": "2026-12-17T11:13:36.696Z"
+  },
+  {
+    "id": "1797506002438_vyonnf",
+    "value": {
+      "name": "MOHSIN",
+      "rating": 5,
+      "text": "DDDDD",
+      "dish": "AAA",
+      "date": "À l'instant"
+    },
+    "createdAt": "2026-12-17T11:13:22.438Z"
+  }
+]

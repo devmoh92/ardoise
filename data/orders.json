@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1797506167062_uk67yd",
+    "value": {
+      "ref": "CMD-5Q443",
+      "mode": "livraison",
+      "total": 189,
+      "deliveryFee": 15,
+      "items": [
+        {
+          "name": "Formule Déjeuner Rituel",
+          "qty": 1,
+          "price": 89
+        },
+        {
+          "name": "Burrata di Puglia",
+          "qty": 1,
+          "price": 85
+        }
+      ],
+      "name": "MOUHSSINE EZRAIDI",
+      "phone": "0650083262",
+      "address": "Agadir",
+      "note": "",
+      "at": "2026-12-17T11:16:07.059Z"
+    },
+    "createdAt": "2026-12-17T11:16:07.062Z"
+  }
+]

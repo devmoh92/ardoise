@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --cream:#FAF5EA;
+  --paper:#FFFDF7;
+  --sand:#EFE3CC;
+  --olive:#5A6B35;
+  --olive-dark:#333F1E;
+  --terra:#B5502A;
+  --terra-dark:#8F3D1F;
+  --ink:#2C2117;
+  --muted:#756552;
+  --gold:#C49A2C;
+  --line:#E3D5B8;
+}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:'Jost',system-ui,sans-serif}
+.font-display{font-family:'Cormorant Garamond',Georgia,serif}
+::selection{background:var(--terra);color:#fff}
+.texture{background-image:radial-gradient(rgba(90,107,53,.14) 1px,transparent 1px);background-size:22px 22px}
+input,select,textarea{outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--olive)!important;box-shadow:0 0 0 3px rgba(90,107,53,.18)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.rise{animation:rise .7s ease both}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.25)}100%{transform:scale(1)}}
+.pop{animation:pop .35s ease}
