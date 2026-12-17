@@ -175,7 +175,7 @@ export default function App() {
           <a href="#top" className="flex items-center gap-2.5">
             <span className="grid h-10 w-10 place-items-center rounded-full bg-[var(--ember)] text-white"><Flame size={22} /></span>
             <span className="leading-none">
-              <span className="font-display block text-xl font-700 font-bold uppercase tracking-wide">Ma Poêle 5</span>
+              <span className="font-display block text-xl font-700 font-bold uppercase tracking-wide">Ma Poêle</span>
               <span className="text-[10px] font-bold uppercase tracking-[.25em] text-[var(--ember2)]">Smoke House · Agadir</span>
             </span>
           </a>
