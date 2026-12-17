@@ -315,7 +315,7 @@ export default function App() {
       <header data-safe-area-sticky-top className="sticky z-40 border-b border-[var(--line)] bg-[var(--cream)]/95 backdrop-blur" style={{ top: "var(--safe-area-inset-top)" }}>
         <div className="mx-auto flex max-w-[1600px] items-center gap-3 px-4 py-3 sm:px-6">
           <a href="#accueil" className="flex items-baseline gap-2 shrink-0">
-            <span className="font-display text-[26px] font-bold tracking-wide text-[var(--olive-dark)]">RITUEL</span>
+            <span className="font-display text-[26px] font-bold tracking-wide text-[var(--olive-dark)]">RITUEL 123</span>
             <span className="hidden text-[11px] font-semibold uppercase tracking-[0.25em] text-[var(--terra)] sm:inline">Agadir</span>
           </a>
           <nav className="mx-auto hidden items-center gap-5 lg:flex">
