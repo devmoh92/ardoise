@@ -15,15 +15,47 @@ const WA = "https://wa.me/212650083262";
 const ADDRESS = "26 avenue des Forces Armées Royales, Agadir 80000, Maroc ";
 const MAPS_URL = "https://www.google.com/maps/search/?api=1&query=26+avenue+des+Forces+Arm%C3%A9es+Royales%2C+Agadir%2C+Maroc";
 
+function localApi(action: string, args: Record<string, unknown>) {
+  const collection = String(args.collection || "default");
+  const key = `mon_restaurant_${collection}`;
+  const readAll = (): Array<{ id: string; value: unknown; createdAt?: string }> => {
+    try {
+      const raw = localStorage.getItem(key);
+      return raw ? JSON.parse(raw) : [];
+    } catch {
+      return [];
+    }
+  };
+  if (action === "records.list") {
+    return { records: readAll() };
+  }
+  if (action === "records.create") {
+    const items = readAll();
+    const record = {
+      id: `${Date.now()}_${Math.random().toString(36).slice(2, 8)}`,
+      value: args.value,
+      createdAt: new Date().toISOString(),
+    };
+    localStorage.setItem(key, JSON.stringify([record, ...items]));
+    return record;
+  }
+  throw new Error("Action non supportée");
+}
+
 async function api(action: string, args: Record<string, unknown>) {
-  const r = await fetch("actions", {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify({ action, args }),
-  });
-  const j = await r.json().catch(() => ({}));
-  if (!r.ok || j.error) throw new Error(j.error || "Service indisponible");
-  return j.data;
+  try {
+    const r = await fetch("actions", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ action, args }),
+    });
+    if (r.status === 404) return localApi(action, args);
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || j.error) throw new Error(j.error || "Service indisponible");
+    return j.data;
+  } catch {
+    return localApi(action, args);
+  }
 }
 
 type Dish = {
