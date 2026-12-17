@@ -215,7 +215,7 @@ export default function App() {
           <a href="#top" className="flex items-center gap-2.5">
             <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--dore)] text-[var(--dore2)]"><UtensilsCrossed size={17} /></span>
             <span className="leading-tight">
-              <span className="font-display block text-[19px] font-bold text-[var(--creme)]">L'Ardoise Gourmande</span>
+              <span className="font-display block text-[19px] font-bold text-[var(--creme)]">L'Ardoise Gourmande 1</span>
               <span className="block text-[11px] tracking-[0.18em] text-[var(--dore2)] uppercase">Chez Sandrine &amp; Fabrice · Agadir</span>
             </span>
           </a>
