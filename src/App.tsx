@@ -210,24 +210,30 @@ export default function App() {
     <div data-safe-area-inset-root className="min-h-screen overflow-x-clip bg-[var(--creme)]" style={{ boxSizing: "border-box", paddingTop: "var(--safe-area-inset-top)" }}>
 
       {/* ===== Navigation ===== */}
-      <header data-safe-area-sticky-top className="sticky z-40 border-b border-[#333a30] bg-[var(--ardoise)]/95 backdrop-blur" style={{ top: "var(--safe-area-inset-top)" }}>
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-5 gap-y-2 px-4 py-3">
-          <a href="#top" className="flex items-center gap-2.5">
-            <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--dore)] text-[var(--dore2)]"><UtensilsCrossed size={17} /></span>
+      <header data-safe-area-sticky-top className="sticky z-40 border-b border-[#c39a3b]/30 bg-[#171a17]/95 shadow-[0_8px_30px_rgba(0,0,0,0.28)] backdrop-blur-md" style={{ top: "var(--safe-area-inset-top)" }}>
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-5 gap-y-2.5 px-4 py-3">
+          <a href="#top" className="group flex items-center gap-2.5">
+            <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--dore)] bg-[#c39a3b]/15 text-[var(--dore2)] transition group-hover:bg-[var(--dore)] group-hover:text-[var(--ardoise)]"><UtensilsCrossed size={17} /></span>
             <span className="leading-tight">
-              <span className="font-display block text-[19px] font-bold text-[var(--creme)]">L'Ardoise Gourmande 1</span>
+              <span className="font-display block text-[19px] font-bold text-[var(--creme)]">L'Ardoise Gourmande</span>
               <span className="block text-[11px] tracking-[0.18em] text-[var(--dore2)] uppercase">Chez Sandrine &amp; Fabrice · Agadir</span>
             </span>
           </a>
-          <nav className="order-3 flex w-full flex-wrap gap-x-4 gap-y-1 lg:order-2 lg:w-auto lg:flex-1 lg:justify-center">
-            {nav.map(([l, h]) => <a key={h} href={h} className="text-[14px] font-medium text-[#e8dfc9] hover:text-[var(--dore2)]">{l}</a>)}
+          <nav className="order-3 flex w-full flex-wrap justify-center gap-1 pt-1 lg:order-2 lg:w-auto lg:flex-1 lg:pt-0">
+            <div className="flex flex-wrap items-center justify-center gap-1 rounded-full border border-white/10 bg-white/[0.04] px-2 py-1">
+              {nav.map(([l, h]) => (
+                <a key={h} href={h} className="rounded-full px-3 py-1 text-[13.5px] font-medium text-[#e8dfc9] transition-all hover:bg-white/10 hover:text-[var(--dore2)]">
+                  {l}
+                </a>
+              ))}
+            </div>
           </nav>
           <div className="order-2 ml-auto flex items-center gap-2 lg:order-3 lg:ml-0">
-            <button onClick={() => setCartOpen(true)} className="relative flex items-center gap-2 rounded-full border border-[var(--dore)] px-3.5 py-2 text-[14px] font-semibold text-[var(--dore2)] hover:bg-[var(--dore)] hover:text-[var(--ardoise)]" aria-label="Ouvrir le panier">
+            <button onClick={() => setCartOpen(true)} className="relative flex items-center gap-2 rounded-full border border-[var(--dore)] px-3.5 py-2 text-[14px] font-semibold text-[var(--dore2)] transition hover:bg-[var(--dore)] hover:text-[var(--ardoise)]" aria-label="Ouvrir le panier">
               <ShoppingBag size={16} /> Panier
               {cartCount > 0 && <span className="absolute -top-2 -right-2 flex h-5 min-w-5 items-center justify-center rounded-full bg-[var(--olive)] px-1 text-[11px] font-bold text-white">{cartCount}</span>}
             </button>
-            <a href="#reserver" className="rounded-full bg-[var(--dore)] px-4 py-2 text-[14px] font-bold text-[var(--ardoise)] hover:bg-[var(--dore2)]">Réserver</a>
+            <a href="#reserver" className="rounded-full bg-[var(--dore)] px-4 py-2 text-[14px] font-bold text-[var(--ardoise)] shadow-sm transition hover:bg-[var(--dore2)]">Réserver</a>
           </div>
         </div>
       </header>
